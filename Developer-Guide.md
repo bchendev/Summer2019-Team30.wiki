@@ -1,4 +1,4 @@
-# Welcome Guide 
+# Developer Guide 
 This guide is specific to Summer 2019 Team 30 as it uses a combination of technologies such as React, Protobuffs, Maven + Google App Engine.
 
 # Overview
