@@ -9,10 +9,10 @@ The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascri
 ## Setup
 1. Our editor of choice is [VS Code](https://code.visualstudio.com/) because of the really nice extensions for react.
 2. Please install these extensions in VS Code:
-- "Prettier - Code formatter" by Esben Petersen.
-- "ES7 React/Redux/GraphQL/React-Native snippets" by dsznajder
-- "Sublime Babel" by Josh Peng
-- [OPTIONAL] "Monokai++" by Davide Casella. This is just an editor theme to change the colors of VS Code.
+  - "Prettier - Code formatter" by Esben Petersen.
+  - "ES7 React/Redux/GraphQL/React-Native snippets" by dsznajder
+  - "Sublime Babel" by Josh Peng
+  - [OPTIONAL] "Monokai++" by Davide Casella. This is just an editor theme to change the colors of VS Code.
 ![Prettier - Code formatter Extension](https://drive.google.com/open?id=1S_gQfIGAAEo1ieZqZeELb8HBjNTZCTJ2)
 2. Refer to the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) for the latest setup instructions.
 
