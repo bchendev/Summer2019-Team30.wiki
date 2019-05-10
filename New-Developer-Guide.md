@@ -17,17 +17,12 @@ This project is split between server and client. Server refers to any code resid
 5. Save the VS Project. File -> Save Workspace As`. Navigate to the root directory `Summer2019-Team30` and add a new folder named `local`. It must be named `local` because our `.gitignore` will prevent the `local` folder from being pushed to our shared repository on Github. Save your workspace in the `local` folder. My workspace is just called `project.code-workspace`.
 6. Turn format save on in VS Code. Gear icon in the bottom left corner -> Settings -> Type "Format on Save" in the searchbar -> Click checkbox next to "Format on Save".
 
-# Client Development
+# Learning the Client
 The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascript, HTML, CSS. Don't worry if you don't know anything about them now, we will use Youtube to learn.
 
 Watch the [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Make sure you actually manually write the code while watching the video rather than just watching the videos or copy and pasting it from his Github codebase. Typing out the actual code helps with muscle memory. You will not submit the code you write for this Youtube playlist, rather please take a screenshot of the end result.
 
-
-
-
-
-
-# Server Architecture
+# Learning the Server
 The server is compiled using maven and deployed to Google App Engine. The server can be deployed "headless", or no client ui attached to it. The server code generally handles any interaction with Google App Engine such as storing User data or redirect a user to a different web page based on some criteria.
 
 # Client + Server Architecture
