@@ -22,6 +22,9 @@ The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascri
 
 Watch the [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Make sure you actually manually write the code while watching the video rather than just watching the videos or copy and pasting it from his Github codebase. Typing out the actual code helps with muscle memory. You will not submit the code you write for this Youtube playlist, rather please take a screenshot of the end result.
 
+Important Takeaways from the videos:
+1. [Video #10](https://www.youtube.com/watch?v=5QwNCX3UbXc&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG&index=11&t=0s) demonstrates how to run a terminal in VS Code. This is super useful so you don't have a bunch of terminals open.
+
 # Learning the Server
 The server is compiled using maven and deployed to Google App Engine. The server can be deployed "headless", or no client ui attached to it. The server code generally handles any interaction with Google App Engine such as storing User data or redirect a user to a different web page based on some criteria.
 
