@@ -1,9 +1,11 @@
 # Overview
-This guide is specific to Summer 2019 Team 30 as it uses a combination of technologies such as React, Protobuffs, Maven + Google App Engine.
+This guide is specific to Summer 2019 Team 30 as it uses a combination of technologies such as React, Redux, Protobuffs, Maven + Google App Engine. The technologies we use are specific to modern day web development. Many of these tools have been developed to make web development significantly easier than using vanilla javascript. While we sacrifice setup and learning time to understand how to use each of these frameworks, the ultimate goal is to make our future development time significantly faster.
 
-This project is split between server and client. Server refers to any code residing in the //server folder and client refers to any code residing in the //client folder. The server and client are "compiled" differently. Compiled is in quotes because the client isn't really compiled, but rather "transpiled" from jsx (javascript xml) to javascript.
+This project is split between server and client. Server refers to any code residing in the `//server folder` and client refers to any code residing in the `//client folder`. The `//` refers to the root folder which holds our repository.
 
-# Client Architecture
+# Client Development
+The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascript, HTML, CSS. Don't worry if you don't know anything about them now, we will use Youtube to learn.
+
 Go through the entire tutorial [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Make sure you actually do the tutorial rather than just watching the videos. Typing out the actual code helps alot!
 
 Important notes about the playlist:
