@@ -3,28 +3,27 @@ This guide is specific to Summer 2019 Team 30 as it uses a combination of techno
 
 This project is split between server and client. Server refers to any code residing in the `//server folder` and client refers to any code residing in the `//client folder`. The `//` refers to the root folder which holds our repository.
 
+# Editor Setup
+1. Our editor of choice is [VS Code](https://code.visualstudio.com/) because of the really nice extensions for react.
+2. Please install these extensions in VS Code:
+- `"Prettier - Code formatter"` by Esben Petersen.
+- `"ES7 React/Redux/GraphQL/React-Native snippets"` by dsznajder
+- `"Sublime Babel"` by Josh Peng
+- [OPTIONAL] `"Monokai++"` by Davide Casella. This is just an editor theme to change the colors of VS Code.
+
+3. Refer to the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) for cloning the repo. "Cloning the repo/repository" means to get the code from Github on to your computer.
+
+4. Add the root folder of the cloned repo to VS Code. `File -> Add Folder To Workspace -> Summer2019-Team30`.
+5. Save the VS Project. File -> Save Workspace As`. Navigate to the root directory `Summer2019-Team30` and add a new folder named `local`. It must be named `local` because our `.gitignore` will prevent the `local` folder from being pushed to our shared repository on Github. Save your workspace in the `local` folder. My workspace is just called `project.code-workspace`.
+6. Turn format save on in VS Code. Gear icon in the bottom left corner -> Settings -> Type "Format on Save" in the searchbar -> Click checkbox next to "Format on Save".
+
 # Client Development
 The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascript, HTML, CSS. Don't worry if you don't know anything about them now, we will use Youtube to learn.
 
-## Setup
-1. Our editor of choice is [VS Code](https://code.visualstudio.com/) because of the really nice extensions for react.
-2. Please install these extensions in VS Code:
-- "Prettier - Code formatter" by Esben Petersen.
-- "ES7 React/Redux/GraphQL/React-Native snippets" by dsznajder
-- "Sublime Babel" by Josh Peng
-- [OPTIONAL] "Monokai++" by Davide Casella. This is just an editor theme to change the colors of VS Code.
-
-![](https://doc-04-6s-docs.googleusercontent.com/docs/securesc/fnfssvns715l464be29ol2ro4aca0e08/49ggk85i3elqcbhjp91sdio2tro6gaa0/1557460800000/14799148636466649211/14799148636466649211/1S_gQfIGAAEo1ieZqZeELb8HBjNTZCTJ2?h=06330124839266761077)
-
-2. Refer to the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) for the latest setup instructions.
-
-Important notes about the playlist:
-* I use Visual Studio Code and the same extensions as The Net Ninja.
-* Please also add the VS Code extension "Prettier - Code Formatter" by Esben Petersen which has over 8 million downloads.
-* In VS Code, click the gear icon in the bottom left corner and click settings. In the search bar, type "Format on Save". The first item should be "Editor: Format on Save". Click the checkbox.
-
-
 Watch the [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Make sure you actually manually write the code while watching the video rather than just watching the videos or copy and pasting it from his Github codebase. Typing out the actual code helps with muscle memory. You will not submit the code you write for this Youtube playlist, rather please take a screenshot of your final product.
+
+
+
 
 
 
