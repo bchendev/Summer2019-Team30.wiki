@@ -14,7 +14,7 @@ The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascri
 - "Sublime Babel" by Josh Peng
 - [OPTIONAL] "Monokai++" by Davide Casella. This is just an editor theme to change the colors of VS Code.
 
-![](https://drive.google.com/open?id=1S_gQfIGAAEo1ieZqZeELb8HBjNTZCTJ2)
+![](https://drive.google.com/uc?id=1S_gQfIGAAEo1ieZqZeELb8HBjNTZCTJ2)
 
 2. Refer to the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) for the latest setup instructions.
 
