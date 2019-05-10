@@ -27,6 +27,3 @@ Important Takeaways from the videos:
 
 # Learning the Server
 The server is compiled using maven and deployed to Google App Engine. The server can be deployed "headless", or no client ui attached to it. The server code generally handles any interaction with Google App Engine such as storing User data or redirect a user to a different web page based on some criteria.
-
-# Client + Server Architecture
-The client and server can run separately, however there are times where you need to run both at the same time to test end-to-end interaction. Maven will copy everything in the //client/build directory to the //server/target so that when Maven deploys a local development server to http://localhost:8080 or a deployment to our live website, the client and server code is bundled together in web app. The web app file time is `.war` which stands for web application resource file. 
