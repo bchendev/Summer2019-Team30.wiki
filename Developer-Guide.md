@@ -1,7 +1,6 @@
-# Developer Guide 
+# Overview
 This guide is specific to Summer 2019 Team 30 as it uses a combination of technologies such as React, Protobuffs, Maven + Google App Engine.
 
-# Overview
 This project is split between server and client. Server refers to any code residing in the server/ folder and client refers to any code residing in the client/ folder. The server and client are "compiled" differently. Compiled is in quotes because the client isn't really compiled, but rather "transpiled" to javascript.
 
 # Client Architecture
