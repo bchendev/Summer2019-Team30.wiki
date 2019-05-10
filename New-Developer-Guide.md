@@ -6,12 +6,20 @@ This project is split between server and client. Server refers to any code resid
 # Client Development
 The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascript, HTML, CSS. Don't worry if you don't know anything about them now, we will use Youtube to learn.
 
-Go through the entire tutorial [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Make sure you actually do the tutorial rather than just watching the videos. Typing out the actual code helps alot!
+## Setup
+1. Our editor of choice is [VS Code](https://code.visualstudio.com/) because of the really nice extensions for react.
+2. 
+2. Refer to the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) for the latest setup instructions.
 
 Important notes about the playlist:
 * I use Visual Studio Code and the same extensions as The Net Ninja.
 * Please also add the VS Code extension "Prettier - Code Formatter" by Esben Petersen which has over 8 million downloads.
 * In VS Code, click the gear icon in the bottom left corner and click settings. In the search bar, type "Format on Save". The first item should be "Editor: Format on Save". Click the checkbox.
+
+
+Watch the [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Make sure you actually manually write the code while watching the video rather than just watching the videos or copy and pasting it from his Github codebase. Typing out the actual code helps with muscle memory. You will not submit the code you write for this Youtube playlist, rather please take a screenshot of your final product.
+
+
 
 # Server Architecture
 The server is compiled using maven and deployed to Google App Engine. The server can be deployed "headless", or no client ui attached to it. The server code generally handles any interaction with Google App Engine such as storing User data or redirect a user to a different web page based on some criteria.
