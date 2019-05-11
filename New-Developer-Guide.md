@@ -3,7 +3,7 @@ This guide is specific to Summer 2019 Team 30 as it uses a combination of techno
 
 This project is split between server and client. Server refers to any code residing in the `//server folder` and client refers to any code residing in the `//client folder`. The `//` refers to the root folder which holds our repository aka `Summer2019-Team30`.
 
-## Setup for CodeU Students
+## Environment Setup for CodeU Students
 If you are not a CodeU student, you can skip this section because it won't make sense.
 
 You will need to be logged into your CodeU account to perform these steups.
@@ -11,8 +11,8 @@ You will need to be logged into your CodeU account to perform these steups.
 2. Do not do Github Repo Setup and App Engine Setup since those tasks will be pre-setup for you.
 3. [Optional] Do [Setup Confirmation](https://sites.google.com/codeustudents.com/summer2019/week0-codeu-project-setup/setup-confirmation-index-html). Instead of running `mvn appengine:devserver`, follow the commands on our [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md). Our project uses slightly different technologies as the main project.
 
-## Setup for Non CodeU Students
-If you are not a CodeU student and happen to stumble upon this repository then you should be able to read the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) to get set up.
+## Environment Setup for Non CodeU Students
+If you are not a CodeU student and happen to stumble upon this repository then you should be able to read the [README.md](https://github.com/fluffysheep-codeu/Summer2019-Team30/blob/master/README.md) to setup your environment.
 
 ## Editor Setup
 1. Our editor of choice is [VS Code](https://code.visualstudio.com/) because of the really nice extensions for react.
