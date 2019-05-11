@@ -35,8 +35,8 @@ The client uses React, Redux, and Protobuffs (aka Protos). You will use Javascri
 Watch [React + Redux Tutorial on Youtube by The Net Ninja](https://www.youtube.com/playlist?list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG). Typing the code while watching helps you remember it better. You can watch it at 2X speed because the tutorial is long.
 
 Important Takeaways from the videos:
-1. [Video #10](https://www.youtube.com/watch?v=5QwNCX3UbXc&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG&index=11&t=0s) demonstrates how to run a terminal in VS Code. This is super useful so you don't have a bunch of terminals open.
-2. [Video #6](https://www.youtube.com/watch?v=-XQ2zCdxw0I&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG&index=6) pay special attention to how you debug web applications. You can debug them directly through chrome because chrome has a debugger! React Dev Tools allows you to see the state of each react element on the page.
+1. [Video #6](https://www.youtube.com/watch?v=-XQ2zCdxw0I&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG&index=6) pay special attention to how you debug web applications. You can debug them directly through chrome because chrome has a debugger! React Dev Tools allows you to see the state of each react element on the page.
+2. [Video #10](https://www.youtube.com/watch?v=5QwNCX3UbXc&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG&index=11&t=0s) demonstrates how to run a terminal in VS Code. This is super useful so you don't have a bunch of terminals open.
 3. [Video #34](https://www.youtube.com/watch?v=HKU24nY8Hsc&list=PL4cUxeGkcC9ij8CfkAY2RAGb-tmkNwQHG&index=35&t=0s) is the start of Redux.
 
 ## Learning the Server
